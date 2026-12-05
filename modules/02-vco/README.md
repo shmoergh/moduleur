@@ -132,7 +132,16 @@ Note that the VCO is limited to about 7-8 octaves. Beyond that, expect the pitch
 
 <img width="1418" height="994" alt="CleanShot 2026-03-30 at 10 14 48@2x" src="https://github.com/user-attachments/assets/b1d1f9be-6bc8-4b62-820f-fb4352fdacac" />
 
-<br>
+
+## Mods
+
+### Glide UI
+
+On the standard VCO UI board, the PWM knob sets the pulse width of the square wave.
+
+The **Glide UI board** replaces the PWM knob with a Glide knob. Turn it up to make the pitch slide more slowly from one note to the next, creating portamento.
+
+On the Glide UI, the PWM jack is used for Glided Pitch Out. Patch it into another VCO’s 1 V/oct input to make both oscillators follow the same glide.
 
 
 ## License
