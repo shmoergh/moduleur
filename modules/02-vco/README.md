@@ -139,9 +139,11 @@ Note that the VCO is limited to about 7-8 octaves. Beyond that, expect the pitch
 
 On the standard VCO UI board, the PWM knob sets the pulse width of the square wave.
 
-The **Glide UI board** replaces the PWM knob with a Glide knob. Turn it up to make the pitch slide more slowly from one note to the next, creating portamento.
+The **[Glide UI board](electronics/mods/ui-glide)** replaces the PWM knob with a Glide knob. Turn it up to make the pitch slide more slowly from one note to the next, creating portamento.
 
 On the Glide UI, the PWM jack is used for Glided Pitch Out. Patch it into another VCO’s 1 V/oct input to make both oscillators follow the same glide.
+
+<img width="1596" height="1152" alt="image" src="https://github.com/user-attachments/assets/6d197503-595d-4cd1-bcc8-0c263752b0b6" />
 
 
 ## License
