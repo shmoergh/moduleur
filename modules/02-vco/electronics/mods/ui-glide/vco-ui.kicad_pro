@@ -520,7 +520,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "vco-ui-glide.kicad_pro",
+    "filename": "vco-ui.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -633,13 +633,13 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
-          "label": "Part no.",
+          "label": "Part No.",
           "name": "Part no.",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -673,15 +673,39 @@
         },
         {
           "group_by": false,
-          "label": "Part No.",
-          "name": "Part No.",
+          "label": "Note",
+          "name": "Note",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Mouser",
+          "name": "Mouser",
           "show": false
         },
         {
           "group_by": false,
-          "label": "Note",
-          "name": "Note",
-          "show": true
+          "label": "Field4",
+          "name": "Field4",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -735,8 +759,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "vco-ui-glide.kicad_sch",
-        "name": "vco-ui-glide",
+        "filename": "vco-ui.kicad_sch",
+        "name": "vco-ui",
         "uuid": "ab333f71-eefa-415f-b212-ebe7a942b1c8"
       }
     ],
@@ -746,7 +770,7 @@
   "sheets": [
     [
       "ab333f71-eefa-415f-b212-ebe7a942b1c8",
-      "vco-ui-glide"
+      "vco-ui"
     ]
   ],
   "text_variables": {},

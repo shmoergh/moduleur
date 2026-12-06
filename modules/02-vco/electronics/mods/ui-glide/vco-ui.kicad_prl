@@ -60,7 +60,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "vco-ui-glide.kicad_prl",
+    "filename": "vco-ui.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
