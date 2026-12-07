@@ -520,7 +520,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "vco-ui.kicad_pro",
+    "filename": "vco-ui-glide.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -609,19 +609,19 @@
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -675,7 +675,7 @@
           "group_by": false,
           "label": "Note",
           "name": "Note",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -759,8 +759,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "vco-ui.kicad_sch",
-        "name": "vco-ui",
+        "filename": "vco-ui-glide.kicad_sch",
+        "name": "vco-ui-glide",
         "uuid": "ab333f71-eefa-415f-b212-ebe7a942b1c8"
       }
     ],
@@ -770,7 +770,7 @@
   "sheets": [
     [
       "ab333f71-eefa-415f-b212-ebe7a942b1c8",
-      "vco-ui"
+      "vco-ui-glide"
     ]
   ],
   "text_variables": {},
