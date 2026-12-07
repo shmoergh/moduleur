@@ -6061,7 +6061,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "595-TL072ACP"
 			(at 229.87 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -6755,6 +6755,17 @@
 			)
 		)
 		(property "Part URL" "https://mou.sr/46cEvF7"
+			(at 151.13 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part no." "603-MFR-25FRF52-220K"
 			(at 151.13 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -9045,7 +9056,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "595-TL072ACP"
 			(at 135.89 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9222,6 +9233,17 @@
 			)
 		)
 		(property "Part URL" "https://mou.sr/4jyi02q"
+			(at 50.8 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part no." "603-MFR-25FRF52-130K"
 			(at 50.8 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9675,7 +9697,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "810-FA18X8R1E10400"
 			(at 143.51 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9888,7 +9910,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "595-TL072ACP"
 			(at 184.15 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10767,6 +10789,17 @@
 				)
 			)
 		)
+		(property "Part no." "603-MFR-25FBF52-510K"
+			(at 109.22 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2bd37fd1-aee6-4e2e-a5c5-6b5ba0ae78fd")
 		)
@@ -11206,6 +11239,17 @@
 			)
 		)
 		(property "Part URL" "https://mou.sr/4jr5HpS"
+			(at 109.22 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part no." "603-MFR-25FBF52-510K"
 			(at 109.22 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -12432,7 +12476,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "810-FA18X8R1E10400"
 			(at 143.51 184.15 0)
 			(hide yes)
 			(show_name no)

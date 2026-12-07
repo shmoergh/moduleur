@@ -254,7 +254,7 @@
 		)
 		(path "/25360233-60d0-408c-95f8-57fc18c5cc1a")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -898,7 +898,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/c70a5a87-da99-428e-b616-400af408d6be")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1325,10 +1325,23 @@
 				)
 			)
 		)
+		(property "Part no." "603-MFR-25FRF52-220K"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3456f7de-5272-4796-9e1d-27b2e3a25fe8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/22e636da-2863-467a-90f1-63466dc951a1")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1662,7 +1675,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/b58159f9-6099-4790-9dea-dc3fe143c5fa")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2013,7 +2026,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/4483b669-bc5a-47db-ba95-1dfc50911044")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2219,7 +2232,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "595-TL072ACP"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2248,7 +2261,7 @@
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
 		(path "/65bb8b79-6b8f-4f30-b521-8dbd655eb3dd")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2621,7 +2634,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/d533869d-8481-4b85-8d1a-9242e161bde5")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3065,7 +3078,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/4f740bec-ab1b-436c-92f8-dd6c7877c025")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3241,7 +3254,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/27bd3ff8-fff8-4d5e-8899-aaec8ef80f16")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3685,7 +3698,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/b920fbf4-9d20-423f-9ca7-e454e940c1aa")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3829,7 +3842,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "810-FA18X8R1E10400"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3858,7 +3871,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dfa82602-6180-4f37-a367-9af873892bb8")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4082,7 +4095,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e4e62855-4d90-4bc2-b6fb-d6ed6a1f11cb")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4551,7 +4564,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/230fdca0-3f04-42b9-be06-e544b96ac619")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4995,7 +5008,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/6951e5e7-e911-4785-b3cf-89164ec0b2fc")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5208,7 +5221,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/d6e67475-0d8e-48ac-a196-5e86f28f555f")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5511,7 +5524,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/be661c8d-8882-4b60-9ba0-c7be95a626ba")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5657,10 +5670,23 @@
 				)
 			)
 		)
+		(property "Part no." "603-MFR-25FBF52-510K"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d850c1aa-4bfb-4129-86bb-33b89013738f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b2582fbf-9fda-4210-a300-662a951f229d")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6097,7 +6123,7 @@
 				)
 			)
 		)
-		(property "Part no." ""
+		(property "Part no." "810-FA18X8R1E10400"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6126,7 +6152,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/70a37813-2ed2-4ad9-9257-ef75eb4d533d")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6350,7 +6376,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/58f96486-c32a-4a32-8480-243cfc0e6cff")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6723,7 +6749,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/d92799e6-b50c-4b96-8772-cd8b4caa5ae0")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7027,7 +7053,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a9841071-036d-4814-a9a1-6a468073c3e0")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7363,7 +7389,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/1b7fd278-d92a-44ef-a37c-c813243ece8e")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7859,7 +7885,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/828c386d-894f-43b6-a54e-a38250cbe417")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8147,10 +8173,23 @@
 				)
 			)
 		)
+		(property "Part no." "603-MFR-25FRF52-130K"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9be3ea42-71f7-4403-b52d-a609e4244603")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/66b10740-df7c-4d75-9704-64696042c4a5")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8472,7 +8511,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/463e42d9-4fd7-49d1-a09e-efe1980a07c2")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8793,7 +8832,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/49c20fbe-19db-4e89-9978-ad9bce81c97b")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8939,10 +8978,23 @@
 				)
 			)
 		)
+		(property "Part no." "603-MFR-25FBF52-510K"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ccb598a-f35c-44b5-80bd-e48818631960")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/bb366945-f751-4402-b85c-a0c42ff5e88d")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9278,7 +9330,7 @@
 		(property ki_fp_filters "Jack*")
 		(path "/4d799e58-c9b5-4b03-8d6c-ae248ab90695")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9867,7 +9919,7 @@
 		(property ki_fp_filters "Jumper* TestPoint*3Pads* TestPoint*Bridge*")
 		(path "/0a3935cd-75e1-44f5-b6fc-5bb02c445254")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10621,7 +10673,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/5bcbafd4-ff94-4205-82af-8a4e0a8ddef3")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10979,7 +11031,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/49dc35a7-069a-4c6f-b14b-9a05a9fe767b")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11393,7 +11445,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/67a21a82-c65f-4328-b977-6dca5fb3f316")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12054,7 +12106,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/438ce122-d8bf-4878-9d0d-963bd2ddbd91")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12567,7 +12619,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/81b20ede-32d6-4ae5-ac54-dfeb239fad81")
 		(sheetname "/")
-		(sheetfile "vco-ui.kicad_sch")
+		(sheetfile "vco-ui-glide.kicad_sch")
 		(units
 			(unit
 				(name "A")
