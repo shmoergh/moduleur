@@ -19,7 +19,8 @@ Join the [Shmøergh Discord server](https://discord.gg/CAynJwSkaW).
 
 ## Building
 
-[Read the build guide &rarr;](https://github.com/shmoergh/moduleur/wiki)
+- ↗️ [Open the Moduleur Build Guide](https://www.shmoergh.com/guides/moduleur-build-guide/) 
+- ⬇️ [Download the Moduleur Build Guide PDF](https://github.com/shmoergh/moduleur/blob/main/moduleur-build-guide.pdf)
 
 ## Modules
 
